@@ -3,8 +3,8 @@ The objective of the project is to communicate between two BeagleBone Black usin
 This project is a prototype for a security system that provides authentication using a fingerprint scanner. The IR sensor in addition detects the presence of person and activates the fingerprint sensor.
 
 
-#Goals and Motivation
-[Block diagram]
+# Goals and Motivation
+[Block diagram](https://github.com/cu-ecen-5013/final-project-pankaj4007/blob/master/diagrams/AESD%20Block%20diagram.png)
 Goal of the project is to design a security platform on BeagleBone Black using custom Linux setup by buildroot environment. 
 We would be using the fingerprint sensor for authentication and two beaglebone blacks to implement a client-server communication.
 
@@ -33,9 +33,9 @@ We would be using socket server program used in assignment5 and kernel driver im
 We do not intend to use any shared material from other courses.
 
 # Source Code Organization
-Buildroot or Yocto Repository will be hosted at Buildroot base[link]
+Buildroot Repository will be hosted at [Buildroot base](https://github.com/cu-ecen-5013/final-project-pankaj4007)
 
-Application code will be hosted in in a repository at Source Code[link]
+Application code will be hosted in a repository at [Source Code](https://github.com/cu-ecen-5013/final-project-adityavarshney100)
 
 # Group Overview
 
@@ -45,4 +45,4 @@ Pankaj Solanki : Partial buildroot on beaglebone, Socket implementation, message
 Aditya Varshney: Partial buildroot on beaglebone, shared memory implementation, custom uart driver, IR sensor interfacing
 
 # Schedule Page
-Project Schedule
+[Project Schedule](https://github.com/cu-ecen-5013/final-project-pankaj4007/wiki/Project-Schedule)
