@@ -4,12 +4,11 @@ This project is a prototype for a security system that provides authentication u
 
 
 # Goals and Motivation
-[Block diagram](https://github.com/cu-ecen-5013/final-project-pankaj4007/blob/master/diagrams/AESD%20Block%20diagram.png)
 Goal of the project is to design a security platform on BeagleBone Black using custom Linux setup by buildroot environment. 
 We would be using the fingerprint sensor for authentication and two beaglebone blacks to implement a client-server communication.
 
 The motivation for our project is to take a deeper dive into the concepts learned in ECEN 5713 and apply them in real world applications. 
-
+![Block Diagram](https://github.com/cu-ecen-5013/final-project-pankaj4007/blob/master/diagrams/AESD%20Block%20diagram.png)
 
 # Target Build System
 Project would be based on buildroot.
