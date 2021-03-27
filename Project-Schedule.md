@@ -1,7 +1,3 @@
-
-## Helpful markdown links:
-[organizing-information-with-tables](https://help.github.com/en/articles/organizing-information-with-tables)
-
 ## Status Icons
 
 :x: Not started (Issue should include DoD)
