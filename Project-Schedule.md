@@ -11,9 +11,9 @@
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     |:x:| Pankaj, Aditya      	| Buildroot on beaglebone|
-| Sprint 1     |:x:| Pankaj       	| Fingerprint hardware interfacing |
-| Sprint 1     |:x:| Aditya		| IR Sensor hardware interfacing |
+| Sprint 1     |:heavy_plus_sign:| Pankaj, Aditya      	| Buildroot on beaglebone|
+| Sprint 1     |:heavy_plus_sign:| Pankaj       	| Fingerprint hardware interfacing |
+| Sprint 1     |:heavy_plus_sign:| Aditya		| IR Sensor hardware interfacing |
 | Sprint 2     |:x:| Pankaj               | Implementing Socket Server on Beaglebone |
 | Sprint 2     |:x:| Aditya		| Implementing shared memory|
 | Sprint 2     | :x:     | Aditya		| Implementing built-in uart driver|
