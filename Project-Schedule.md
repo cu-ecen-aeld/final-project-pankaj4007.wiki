@@ -15,7 +15,7 @@
 | Sprint 1     |:heavy_check_mark:| Aditya      	| [Buildroot on beaglebone](https://github.com/cu-ecen-5013/final-project-adityavarshney100/issues/1)|
 | Sprint 1     |:heavy_check_mark:| Pankaj       	| [Fingerprint hardware interfacing](https://github.com/cu-ecen-5013/final-project-pankaj4007/issues/3) |
 | Sprint 1     |:heavy_check_mark:| Aditya		| [IR Sensor hardware interfacing](https://github.com/cu-ecen-5013/final-project-adityavarshney100/issues/2) |
-| Sprint 2     |:heavy_plus_sign:| Pankaj               | [Implementing Socket Server on Beaglebone](https://github.com/cu-ecen-5013/final-project-pankaj4007/issues/4) |
+| Sprint 2     |:heavy_check_mark:| Pankaj               | [Implementing Socket Server on Beaglebone](https://github.com/cu-ecen-5013/final-project-pankaj4007/issues/4) |
 | Sprint 2     |:heavy_plus_sign:| Aditya		| [Implementing shared memory](https://github.com/cu-ecen-5013/final-project-adityavarshney100/issues/3)|
 | Sprint 2     | :heavy_plus_sign:     | Aditya		| [Implementing built-in uart driver](https://github.com/cu-ecen-5013/final-project-adityavarshney100/issues/4)|
 | Sprint 3     | :x:     | Pankaj               | Implementing message queues |
