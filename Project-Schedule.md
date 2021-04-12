@@ -20,4 +20,4 @@
 | Sprint 3     |:heavy_plus_sign:| Aditya		| [Implementing shared memory](https://github.com/cu-ecen-5013/final-project-adityavarshney100/issues/3)|
 | Sprint 3     | :heavy_plus_sign:     | Pankaj               | [Implementing message queues](https://github.com/cu-ecen-5013/final-project-pankaj4007/issues/5) |
 | Sprint 3     | :heavy_plus_sign:     | Pankaj               | [Interfacing LEDs on Server side](https://github.com/cu-ecen-5013/final-project-pankaj4007/issues/6) |
-| Sprint 3     | :x:     | Aditya		| Custom UART Driver for fingerprint sensor|
+| Sprint 3     | :heavy_plus_sign:     | Aditya		| [Implement Fingerprint Sensor through UART](https://github.com/cu-ecen-5013/final-project-adityavarshney100/issues/5) |
