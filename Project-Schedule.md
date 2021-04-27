@@ -20,6 +20,6 @@
 | Sprint 3     |:heavy_check_mark:| Aditya		| [Implementing shared memory](https://github.com/cu-ecen-5013/final-project-adityavarshney100/issues/3)|
 | Sprint 3     | :heavy_check_mark:     | Pankaj               | [Implementing message queues](https://github.com/cu-ecen-5013/final-project-pankaj4007/issues/5) |
 | Sprint 3     | :heavy_check_mark:     | Pankaj               | [Interfacing LEDs on Server side](https://github.com/cu-ecen-5013/final-project-pankaj4007/issues/6) |
-| Sprint 3     | :heavy_plus_sign:     | Aditya		| [Implement Fingerprint Sensor through UART](https://github.com/cu-ecen-5013/final-project-adityavarshney100/issues/5) |
-| Sprint 4     | :heavy_plus_sign:     | Pankaj		| [Integration of Server side code](https://github.com/cu-ecen-5013/final-project-pankaj4007/issues/7) |
-| Sprint 4     | :heavy_plus_sign:     | Aditya		| [Integration of Client side code](https://github.com/cu-ecen-5013/final-project-adityavarshney100/issues/6) |
+| Sprint 3     | :heavy_check_mark:     | Aditya		| [Implement Fingerprint Sensor through UART](https://github.com/cu-ecen-5013/final-project-adityavarshney100/issues/5) |
+| Sprint 4     | :heavy_check_mark:     | Pankaj		| [Integration of Server side code](https://github.com/cu-ecen-5013/final-project-pankaj4007/issues/7) |
+| Sprint 4     | :heavy_check_mark:     | Aditya		| [Integration of Client side code](https://github.com/cu-ecen-5013/final-project-adityavarshney100/issues/6) |
