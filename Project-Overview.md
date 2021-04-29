@@ -1,6 +1,6 @@
 # Overview
-The objective of the project is to communicate between two BeagleBone Black using a server-client implementation. Client would be reading the data from the fingerprint sensor and IR Sensor and sending it across the server.
-This project is a prototype for a security system that provides authentication using a fingerprint scanner. The IR sensor in addition detects the presence of a person and activates the fingerprint sensor.
+The objective of the project is to communicate between two BeagleBone Black using a server-client implementation. Client would be reading the data from the fingerprint sensor and sending it across the server.
+This project is a prototype for a security system that provides authentication using a fingerprint scanner.
 PS: IR Sensor was not included because it had some hardware issue and was not giving correct readings.
 
 
@@ -16,7 +16,7 @@ The motivation for our project is to take a deeper dive into the concepts learne
 Project would be based on buildroot.
 
 # Hardware Platform
-Project would require two BeagleBone Black, fingerprint sensor(GT-521F32) and an IR Module
+Project would require two BeagleBone Black, fingerprint sensor(GT-521F32)
 
 # Open Source Projects Used
 We do not intend to use any open source projects
