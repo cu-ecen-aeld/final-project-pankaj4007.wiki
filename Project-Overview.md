@@ -1,6 +1,7 @@
 # Overview
 The objective of the project is to communicate between two BeagleBone Black using a server-client implementation. Client would be reading the data from the fingerprint sensor and IR Sensor and sending it across the server.
-This project is a prototype for a security system that provides authentication using a fingerprint scanner. The IR sensor in addition detects the presence of person and activates the fingerprint sensor.
+This project is a prototype for a security system that provides authentication using a fingerprint scanner. The IR sensor in addition detects the presence of a person and activates the fingerprint sensor.
+PS: IR Sensor was not included because it had some hardware issue and was not giving correct readings.
 
 
 # Goals and Motivation
@@ -8,7 +9,8 @@ Goal of the project is to design a security platform on BeagleBone Black using c
 We would be using the fingerprint sensor for authentication and two beaglebone blacks to implement a client-server communication.
 
 The motivation for our project is to take a deeper dive into the concepts learned in ECEN 5713 and apply them in real world applications. 
-![Block Diagram](https://github.com/cu-ecen-5013/final-project-pankaj4007/blob/master/diagrams/AESD%20Block%20diagram.png)
+![Block Diagram](https://github.com/cu-ecen-5013/final-project-pankaj4007/blob/master/diagrams/Updated%20AESD%20Block%20diagram.jpeg)
+
 
 # Target Build System
 Project would be based on buildroot.
